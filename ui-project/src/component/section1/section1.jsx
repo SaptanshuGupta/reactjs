@@ -1,0 +1,12 @@
+import Page1Content from './page1content'
+
+const Section1 = (props) => {
+    console.log(props.users)
+  return (
+    <div className="h-screen w-full bg-white">
+      <Page1Content users={props.users} />
+    </div>
+  )
+}
+
+export default Section1
